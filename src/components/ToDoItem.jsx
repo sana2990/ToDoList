@@ -6,7 +6,6 @@ function ToDoItem(props){
         <input
           type="checkbox"
           checked={props.items.isCompleted}
-          readOnly
         />
       </td>
       <td>
