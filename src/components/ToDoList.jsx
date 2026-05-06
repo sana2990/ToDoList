@@ -2,7 +2,7 @@ import ToDoItem from "./ToDoItem";
 import { list as initialList } from "../utils/mockData";
 import { useState } from "react";
 
-function ToDoList(props){
+function ToDoList(props, onDelete){
     console.log("props : ", props);
     const [inputText, setInputText] = useState("");
 
@@ -34,7 +34,7 @@ function ToDoList(props){
 
         <tbody>
           {props.listData.map((data) => (
-            <ToDoItem key={data.id} items={data} />
+            <ToDoItem key={data.id} items={data} onDelete={props.onDelete} onToggle={props.onToggle} />
           ))}
         </tbody>
       </table>
